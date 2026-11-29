@@ -70,6 +70,8 @@ Validation (balanced accuracy, mean ± std over the 5 folds):
 | 3 | AdamW + OneCycle instead of constant lr | 0.655 ± 0.031 | 0.769 |
 | 4 | + weight decay 1e-2 (**final**) | 0.654 ± 0.028 | 0.743 |
 
+Runs 0-2 used an earlier version of the code (Adam, constant learning rate).
+
 Test set (final model):
 
 | | Accuracy | Bal Acc | F1 | QWK |
