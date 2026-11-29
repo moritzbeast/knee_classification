@@ -1,0 +1,11 @@
+{
+  "backbone": "resnet18",
+  "output_dir": "sessions",
+  "csv_dir": "data/CSVs",
+  "epochs": 50,
+  "bs": 32,
+  "lr": 0.0001,
+  "wd": 0.01,
+  "seed": 42,
+  "augment": true
+}
